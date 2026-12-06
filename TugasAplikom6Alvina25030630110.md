@@ -1,4 +1,5 @@
-﻿# Kalkulus dengan EMT
+{% raw %}
+ # Kalkulus dengan EMT
 Nama: Alvina Nuriyatul Aini
 
 
@@ -4146,5 +4147,5 @@ EMT bersama Maxima dapat dipakai untuk menghitung limit, turunan, integral, bari
 secara simbolik maupun numerik. Hasil perangkat lunak tetap perlu diperiksa: tanpa asumsi yang
 tepat Maxima dapat gagal atau memberi jawaban keliru, dan grafik membantu memastikan
 kebenarannya.
-
+{% endraw %}
 
