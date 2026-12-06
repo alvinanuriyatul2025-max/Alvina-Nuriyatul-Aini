@@ -1,4 +1,5 @@
-﻿# TugasAplikom8Alvina25030630110
+{% raw %}
+# TugasAplikom8Alvina25030630110
 Nama : Alvina Nuriyatul Aini
 
 
@@ -3274,5 +3275,5 @@ dan a0=7,0; a1=0,25; a2=-11 (sama dengan hasil pada buku). Jadi f=7+0,25 x1-11 x
          4.45 
 
 Nilai f hasil model (G.a) dapat dibandingkan dengan data f untuk melihat galatnya.
-
+{% endraw %}
 
