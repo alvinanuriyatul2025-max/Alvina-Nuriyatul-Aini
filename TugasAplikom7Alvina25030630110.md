@@ -1,4 +1,5 @@
-﻿# Visualisasi dan Perhitungan Geometri dengan EMT
+{% raw %}
+# Visualisasi dan Perhitungan Geometri dengan EMT
 NAMA: ALVINA NURIYATUL AINI
 
 
@@ -3293,5 +3294,5 @@ untuk pembuktian, sedangkan perhitungan numerik memudahkan pengecekan
 dan penggambaran. Teorema-teorema klasik (garis Euler, lingkaran
 sembilan titik, Ptolemeus, Pitot, Ceva, Heron, Dandelin, titik Fermat)
 dapat diverifikasi dengan cara ini.
-
+{% endraw %}
 
