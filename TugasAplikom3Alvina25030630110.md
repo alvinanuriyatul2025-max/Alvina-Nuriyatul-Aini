@@ -1,4 +1,5 @@
-﻿# TugasAplikom3Alvina25030630110
+{% raw %}
+ # TugasAplikom3Alvina25030630110
 NAMA : ALVINA NURIYATUL AINI
 
 
@@ -4633,5 +4634,5 @@ Grafik: Soal 23: y = |x + 3| - 2 dan y = 8
 Penjelasan grafik: Kurva berbentuk huruf V dengan titik terendah (-3, -2). Garis
 mendatar y = 8 memotong kurva di x = -13 dan x = 7. Kedua absis ini adalah solusi
 persamaan |x + 3| - 2 = 8.
-
+{% endraw %}
 
